@@ -1,10 +1,10 @@
-# Tapestry reporting v1.1
+# Client reporting v1.1
 
 First revision: 30/06/2022
 
 ## Revisions
 
-## Tapestry Report Merger turned into Tapestry Report Generator
+## Client Report Merger turned into Client Report Generator
 
 v1.1: Migrated to Google Identity Services.
 
@@ -38,6 +38,6 @@ v0.1: The 2 report files are opened and read, showing a list of them on screen. 
 
 ** Only tested in Chrome. **
 
-## Tapestry Report Merger branch
+## Client Report Merger branch
 
 v1.0.1: Updated for new Sigma reporting process: now it checks if "Sheet1", "Dataset4", "Dataset1" exist, in that order, and then it reads the first one that exists.
